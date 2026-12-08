@@ -1,0 +1,55 @@
+{
+  "name": "@pal-lang/framework-fastapi",
+  "version": "0.1.0",
+  "description": "PAL framework plugin for FastAPI: routes, Depends guards, middleware and lifecycle hooks.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "pal",
+    "pal-lang",
+    "pal-plugin"
+  ],
+  "homepage": "https://getpal.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pal-lang/framework-fastapi.git"
+  },
+  "bugs": "https://github.com/pal-lang/framework-fastapi/issues",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "refine.js",
+    "queries",
+    "docs",
+    "README.md"
+  ],
+  "pal": {
+    "plugin": 1,
+    "kind": "framework",
+    "id": "fastapi",
+    "contract": 2,
+    "for": [
+      "python"
+    ],
+    "grammars": {
+      "python": "tree-sitter-python@^0.25.0"
+    }
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "devDependencies": {
+    "@pal-lang/cli": "0.1.0",
+    "@pal-lang/sdk": "0.1.0"
+  }
+}
