@@ -49,7 +49,7 @@
     "test": "node --test \"test/**/*.test.js\""
   },
   "devDependencies": {
-    "@pal-lang/cli": "0.1.1",
-    "@pal-lang/sdk": "0.1.1"
+    "@pal-lang/cli": "~0.1.1",
+    "@pal-lang/sdk": "~0.1.1"
   }
 }
